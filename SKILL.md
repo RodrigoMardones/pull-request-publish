@@ -105,6 +105,8 @@ git log --oneline --decorate <base>..HEAD
 - Detectar el idioma desde los encabezados del template (p. ej. `Cambios` vs `Changes`) y escribir el contenido en ese idioma.
 - Escribir el archivo con la tool de edicion del workspace, en Markdown plano sin code fences envolventes.
 
+El formato canonico del documento (estandar gendarmeria: Revisores / Cambios / Tarea o asunto asociado / Evidencia del cambio), con ejemplo lleno, variantes por repo y reglas de redaccion, esta en [references/pull-request-doc.md](references/pull-request-doc.md). Leerlo cuando se necesite escribir o validar el documento.
+
 ### 3. Asegurar que los commits esten en el remoto (requiere confirmacion)
 
 El PR necesita que la rama head exista en el remoto.

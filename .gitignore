@@ -1,0 +1,23 @@
+# Documento generado por la skill (fuente del cuerpo del PR)
+docs/pull_request_detail.md
+
+# Artefactos de evaluacion de skills (skill-creator)
+pull-request-publish-workspace/
+**/iteration-*/
+**/grading.json
+**/timing.json
+
+# Ruido de sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.idea/
+.vscode/
+*.swp
+*~
+
+# Logs y temporales
+*.log
+*.tmp
